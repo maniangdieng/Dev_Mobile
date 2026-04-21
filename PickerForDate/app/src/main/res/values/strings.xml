@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Picker For Date</string>
+    <string name="texte_choose">Hello Word ! Chosse a Date :</string>
+    <string name="text_date">Date</string>
+</resources>

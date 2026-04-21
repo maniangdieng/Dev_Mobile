@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Background pour les boutons principaux : fond vert #B9F24A avec coins arrondis.
+     Utilisé sur les boutons "SAUVEGARDER", "COMMENCER LA RÉVISION", etc. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Fond vert MAGNSLY -->
+    <solid android:color="#B9F24A" />
+
+    <!-- Coins arrondis (12dp pour un look moderne) -->
+    <corners android:radius="12dp" />
+
+</shape>

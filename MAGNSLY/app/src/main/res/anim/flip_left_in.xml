@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Animation flip entrée : la face verso apparaît en tournant de -90° à 0°.
+     Utilisée dans FlipAnimator pour afficher la traduction de la flashcard.
+     objectAnimator est géré par le code Java (FlipAnimator.java),
+     ce fichier XML est la version "anim" pour les transitions d'Activity. -->
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Rotation sur l'axe Y : arrive de -90° (derrière) jusqu'à 0° (face) -->
+    <objectAnimator
+        android:duration="200"
+        android:propertyName="rotationY"
+        android:valueFrom="-90"
+        android:valueTo="0"
+        android:valueType="floatType"
+        android:interpolator="@android:anim/decelerate_interpolator" />
+
+    <!-- Légère apparition pour accompagner le flip -->
+    <objectAnimator
+        android:duration="200"
+        android:propertyName="alpha"
+        android:valueFrom="0.5"
+        android:valueTo="1.0"
+        android:valueType="floatType" />
+
+</set>

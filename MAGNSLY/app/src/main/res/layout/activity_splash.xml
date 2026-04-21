@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/bg">
+
+    <!-- Icône livre (remplacer par votre vrai logo ImageView si disponible) -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📖"
+        android:textSize="80sp"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Nom de l'application -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MAGNSLY"
+        android:textColor="@color/green_light"
+        android:textSize="42sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.15" />
+
+    <!-- Sous-titre -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="LEARN ENGLISH AT UASZ"
+        android:textColor="@color/gray"
+        android:textSize="13sp"
+        android:letterSpacing="0.1"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>

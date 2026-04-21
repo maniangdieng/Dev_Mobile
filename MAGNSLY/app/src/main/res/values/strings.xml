@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MAGNSLY</string>
+
+    <!-- Navigation -->
+    <string name="nav_accueil">Accueil</string>
+    <string name="nav_listes">Listes</string>
+    <string name="nav_profil">Profil</string>
+
+    <!-- Boutons -->
+    <string name="btn_commencer_revision">COMMENCER LA RÉVISION</string>
+    <string name="btn_voir_traduction">VOIR LA TRADUCTION</string>
+    <string name="btn_je_sais">Je sais</string>
+    <string name="btn_je_sais_pas">Je ne sais pas</string>
+    <string name="btn_sauvegarder">SAUVEGARDER</string>
+    <string name="btn_annuler">ANNULER</string>
+    <string name="btn_voir_toutes_listes">VOIR TOUTES LES LISTES</string>
+
+    <!-- Formulaire -->
+    <string name="hint_mot">Mot *</string>
+    <string name="hint_traduction">Traduction *</string>
+    <string name="hint_phonetique">Phonétique (optionnel)</string>
+    <string name="hint_exemple">Exemple (optionnel)</string>
+    <string name="hint_langue">Langue</string>
+    <string name="hint_recherche">Chercher un mot…</string>
+
+    <!-- Messages -->
+    <string name="liste_vide">Aucun mot dans cette liste.\nAppuyez sur + pour ajouter un mot !</string>
+    <string name="votre_recapitulatif">VOTRE RÉCAPITULATIF</string>
+    <string name="statistiques_profil">STATISTIQUES &amp; PROFIL</string>
+    <string name="progression_des_mots">Progression des Mots</string>
+    <string name="mots_maitrisees">Mots maîtrisés</string>
+    <string name="mes_listes">MES LISTES</string>
+    <string name="ajouter_mot">Ajouter un mot</string>
+    <string name="modifier_mot">Modifier le mot</string>
+</resources>

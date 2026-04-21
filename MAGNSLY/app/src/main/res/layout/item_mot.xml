@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardMot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    android:foreground="?attr/selectableItemBackground"
+    app:cardBackgroundColor="@color/surface"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="3dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:gravity="center_vertical">
+
+        <!-- Colonne principale : mot + traduction + langue -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <!-- Le mot en langue source (grand et blanc) -->
+            <TextView
+                android:id="@+id/tvMot"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mot"
+                android:textColor="@color/gray"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <!-- La traduction (plus petit, vert clair) -->
+            <TextView
+                android:id="@+id/tvTraduction"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Traduction"
+                android:textColor="@color/green_light"
+                android:textSize="14sp"
+                android:layout_marginTop="2dp" />
+
+            <!-- La langue (petit, gris secondaire) -->
+            <TextView
+                android:id="@+id/tvLangue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Langue"
+                android:textColor="@color/text_secondary"
+                android:textSize="12sp"
+                android:layout_marginTop="4dp" />
+
+        </LinearLayout>
+
+        <!-- Colonne droite : score en étoiles -->
+        <TextView
+            android:id="@+id/tvScore"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="☆☆☆☆☆"
+            android:textColor="@color/score_rouge"
+            android:textSize="14sp"
+            android:layout_marginStart="8dp" />
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- ===== TITRE ===== -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📖"
+            android:textSize="36sp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="AJOUTER UN MOT"
+            android:textColor="@color/green_light"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <!-- ===== CHAMP MOT (obligatoire) ===== -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilMot"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:hint="Mot *"
+            app:boxStrokeColor="@color/green_light"
+            app:hintTextColor="@color/green_light">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etMot"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/gray"
+                android:inputType="text"
+                android:imeOptions="actionNext" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- ===== CHAMP TRADUCTION (obligatoire) ===== -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilTraduction"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:hint="Traduction *"
+            app:boxStrokeColor="@color/green_light"
+            app:hintTextColor="@color/green_light">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etTraduction"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/gray"
+                android:inputType="text"
+                android:imeOptions="actionNext" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- ===== CHAMP LANGUE (AutoComplete) ===== -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:hint="Langue"
+            app:boxStrokeColor="@color/green_light"
+            app:hintTextColor="@color/green_light">
+
+            <AutoCompleteTextView
+                android:id="@+id/etLangue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/gray"
+                android:inputType="text" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- ===== CHAMP PHONÉTIQUE (optionnel) ===== -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilPhonetique"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:hint="Phonétique (optionnel)"
+            app:boxStrokeColor="@color/surface2"
+            app:hintTextColor="@color/text_secondary">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etPhonetique"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/gray"
+                android:inputType="text"
+                android:imeOptions="actionNext" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- ===== CHAMP EXEMPLE (optionnel) ===== -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilExemple"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:hint="Exemple (optionnel)"
+            app:boxStrokeColor="@color/surface2"
+            app:hintTextColor="@color/text_secondary">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etExemple"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/gray"
+                android:inputType="textMultiLine"
+                android:minLines="2"
+                android:gravity="top" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- ===== BOUTON SAUVEGARDER ===== -->
+        <Button
+            android:id="@+id/btnSauvegarder"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="SAUVEGARDER"
+            android:textColor="@color/bg"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:backgroundTint="@color/green_light"
+            android:layout_marginBottom="12dp" />
+
+        <!-- ===== BOUTON ANNULER ===== -->
+        <Button
+            android:id="@+id/btnAnnuler"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="ANNULER"
+            android:textColor="@color/green_light"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:backgroundTint="@android:color/transparent"
+            app:strokeColor="@color/green_light"
+            app:strokeWidth="1dp" />
+
+    </LinearLayout>
+</ScrollView>

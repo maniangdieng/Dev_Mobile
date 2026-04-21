@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Animation flip sortie : la face recto disparaît en tournant de 0° à 90°.
+     Utilisée en tandem avec flip_left_in.xml pour simuler le retournement. -->
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Rotation sur l'axe Y : part de 0° (face) jusqu'à 90° (disparaît) -->
+    <objectAnimator
+        android:duration="200"
+        android:propertyName="rotationY"
+        android:valueFrom="0"
+        android:valueTo="90"
+        android:valueType="floatType"
+        android:interpolator="@android:anim/accelerate_interpolator" />
+
+    <!-- Légère disparition pour accompagner le flip -->
+    <objectAnimator
+        android:duration="200"
+        android:propertyName="alpha"
+        android:valueFrom="1.0"
+        android:valueTo="0.5"
+        android:valueType="floatType" />
+
+</set>

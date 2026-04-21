@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Two Activities</string>
+    <string name="activity2_name">Second Activity</string>
+    <string name="text_header">Message recu</string>
+    <string name="editText_main">Enter votre message ici</string>
+    <string name="button_second">Repondre</string>
+    <string name="editText_second">Enter votre reponse ici</string>
+    <string name="text_header_reply">Reponse recue</string>
+
+
+</resources>

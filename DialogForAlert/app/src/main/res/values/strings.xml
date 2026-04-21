@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Dialog For Alert</string>
+    <string name="text_alert">ALERT</string>
+</resources>

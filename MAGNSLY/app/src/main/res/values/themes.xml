@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Thème principal sombre MAGNSLY -->
+    <style name="Theme.Magnsly" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/green_light</item>
+        <item name="colorPrimaryVariant">@color/green</item>
+        <item name="colorOnPrimary">@color/bg</item>
+        <item name="colorSecondary">@color/green</item>
+        <item name="colorOnSecondary">@color/bg</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+        <item name="android:textColorPrimary">@color/gray</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="colorControlActivated">@color/green_light</item>
+        <item name="colorControlHighlight">@color/green_light</item>
+        <!-- TextInputLayout couleur accent -->
+        <item name="colorAccent">@color/green_light</item>
+    </style>
+
+    <!-- Thème Splash plein écran -->
+    <style name="Theme.Magnsly.Splash" parent="Theme.Magnsly">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+
+</resources>

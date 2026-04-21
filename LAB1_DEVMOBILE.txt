@@ -1,0 +1,21 @@
+LAB1_DEVMOBILE :
+
+Question 1
+Quel est le nom du fichier de mise en page de l'activité principale ?
+Réponse : activity_main.xml
+
+Question 2
+Quel est le nom de la ressource chaîne qui spécifie le nom de l'application ?
+Réponse : app_name
+
+Question 3
+Quel outil utilisez-vous pour créer un nouvel émulateur ?
+Réponse : Device (AVD) Manager
+
+Question 4
+Supposons que votre application inclut cette instruction de journalisation :
+Log.i("MainActivity", "MainActivity layout is complete");
+Réponse : Info 
+
+
+
